@@ -35,8 +35,8 @@ I routed the components on the PCB and fixed the DRC errors. I rearranged some c
 
 <img width="642" height="800" alt="{DA9E3A76-231E-4F58-86A1-D28DFBFEFC8F}" src="https://github.com/user-attachments/assets/c584d861-c760-43e3-8b7a-750a20572fec" />
 <img width="956" height="534" alt="{107D4EDE-6009-41DE-AD3A-F59EF6C9EBE9}" src="https://github.com/user-attachments/assets/b2560e87-e39f-4ffb-8268-9b553b3f475d" />
-<img width="954" height="535" alt="{2824571A-F4D0-42C1-8FF1-18AEBFA2E34E}" src="https://github.com/user-
-attachments/assets/fa1aeac9-9379-45e2-84e8-5e88d18f9da6" />
+<img width="956" height="531" alt="{E321B960-D658-4D08-ADB3-E61F71FA467D}" src="https://github.com/user-attachments/assets/80791e01-b924-464f-9967-13208f8c1475" />
+
 
 **Total time spent: 1h 30m**
 
