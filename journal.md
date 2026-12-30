@@ -20,3 +20,11 @@ I assigned the symbols used in the schematic to footprints added from easy2kicad
 <img width="1278" height="800" alt="{C46331C1-2D03-498C-A958-02A8A9587452}" src="https://github.com/user-attachments/assets/e4082b3c-7a43-40de-9e11-950d8c000840" />
 
 **Total time spent: 30m**
+
+# December 30: <PCB Layout and Footprint Fixes>
+
+I updated the PCB from Schematic editor, created a circular PCB board, and arranged everything cleanly onto the board. Then, I fixed some of the footprints that would cause shorts or were not properly numbered. 
+
+<img width="641" height="794" alt="{704FD053-784A-4067-AA38-E4C09B9095F6}" src="https://github.com/user-attachments/assets/68d89d66-1781-4dd2-bf3c-e33a8250e6c4" />
+
+**Total time spent: 1h**
