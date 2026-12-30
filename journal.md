@@ -28,3 +28,15 @@ I updated the PCB from Schematic editor, created a circular PCB board, and arran
 <img width="641" height="794" alt="{704FD053-784A-4067-AA38-E4C09B9095F6}" src="https://github.com/user-attachments/assets/68d89d66-1781-4dd2-bf3c-e33a8250e6c4" />
 
 **Total time spent: 1h**
+
+# December 30: <PCB Routing and DRC>
+
+I routed the components on the PCB and fixed the DRC errors. I rearranged some components and flipped the ESP to the other side to make routing easier. 
+
+<img width="642" height="800" alt="{DA9E3A76-231E-4F58-86A1-D28DFBFEFC8F}" src="https://github.com/user-attachments/assets/c584d861-c760-43e3-8b7a-750a20572fec" />
+<img width="956" height="534" alt="{107D4EDE-6009-41DE-AD3A-F59EF6C9EBE9}" src="https://github.com/user-attachments/assets/b2560e87-e39f-4ffb-8268-9b553b3f475d" />
+<img width="954" height="535" alt="{2824571A-F4D0-42C1-8FF1-18AEBFA2E34E}" src="https://github.com/user-
+attachments/assets/fa1aeac9-9379-45e2-84e8-5e88d18f9da6" />
+
+**Total time spent: 1h 30m**
+
