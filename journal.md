@@ -48,3 +48,12 @@ I imported all electronic components as well as the PCB into Autodesk Fusion. I 
 
 **Total time spent: 1h**
 
+# December 31: <Firmware>
+
+I set up Arduino IDE along with the required libraries and wrote the code based off the tutorial. I had to get lots of help from AI because I'm not very good at coding and have no idea how to make sprites. 
+
+<img width="1280" height="794" alt="{4427D35D-5907-4451-A4D8-313E7C3D9318}" src="https://github.com/user-attachments/assets/348f1876-4dff-4045-b569-fe910283b1d0" />
+
+**Total time spent: 30m**
+
+
