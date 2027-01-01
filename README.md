@@ -1,7 +1,7 @@
 
 # Kittyo-Tamagotchi
 
-This project is a Tamagotchi-style virtual kitten. I've always wanted a kitten in real life, but my family doesn't want the responsibility of taking care of one, so I decided to create one digitally!
+This project is a Tamagotchi-style virtual kitten! It has a little screen and it's powered by a XIAO ESP32 C3 and a 3.7v LiPo battery. It's controlled with 3 buttons and has a buzzer. I've always wanted a kitten in real life, but my family doesn't want the responsibility of taking care of one, so I decided to create one digitally!
 
 Throughout this project, I learned how to use EasyEDA2KiCad and KiCad, create electronic schematics, and design PCBs.
 
