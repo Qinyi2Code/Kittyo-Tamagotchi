@@ -1,0 +1,13 @@
+Total Cost,Part Number,Supplier Link,Unit Cost,Quantity
+$17.54,PCB,https://jlcpcb.com/,$17.54,1
+$5.99,ESP32 C3 SMD,https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html?srsltid=AY6E963m92KEOx4xbbr8mE-GACX2YpbS8HLkXTPuZwX5VBxj49O0E4tS,$5.99,1
+$2.23,LCD,https://www.lcsc.com/product-detail/C5248080.html,$2.23,1
+$0.57,Button,https://www.lcsc.com/product-detail/C2888493.html,$0.01,50
+$2.44,Buzzer,https://www.lcsc.com/product-detail/C49246964.html,$2.44,1
+$5.95,LiPo Battery,https://www.adafruit.com/product/1317?srsltid=AY6E961T3FRiZErJiK1ru4DVy4l1DRs8gJrC7knIUpYetw6SattMrSxh,$5.95,1
+$0.00,3D Printed Case,Me,$0.00,0
+$0.00,,,,
+$0.00,,,,
+$34.72,Subtotal,,,
+$3.21,9.25%,,,
+$37.93,Grand Total,,,
