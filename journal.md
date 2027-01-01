@@ -40,3 +40,11 @@ I routed the components on the PCB and fixed the DRC errors. I rearranged some c
 
 **Total time spent: 1h 30m**
 
+# December 31: <Case Modeling in Fusion>
+
+I imported all electronic components as well as the PCB into Autodesk Fusion. I modeled a circular case around the components and moved everything roughly where it's supposed to be. The components may not be exactly where they are supposed to but I left enough clearance in the case to compensate. 
+
+<img width="1280" height="800" alt="{D23CC937-42D4-4FFB-BB97-36F6C10E5F49}" src="https://github.com/user-attachments/assets/ab45643d-d023-49ee-8094-45fffb5f3baf" />
+
+**Total time spent: 1h**
+
